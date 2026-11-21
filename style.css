@@ -91,23 +91,59 @@ td {
     float: left;
     margin-right: 20px;
     width: 200px;
+    border: 2px solid gold;
+    border-radius: 20px;
+    box-shadow: 10px 10px 5px rgb(44, 43, 43);
 }
 
 .stadion {
     float: right;
     margin-left: 20px;
     width: 400px;
+    border: 2px solid gold;
+    border-radius: 20px;
+    box-shadow: 10px 10px 5px rgb(44, 43, 43);
 }
 
 .csapat {
     display: block;
     margin: 0 auto;
     width: 800px;
-}
-
-
-img {
     border: 2px solid gold;
     border-radius: 20px;
     box-shadow: 10px 10px 5px rgb(44, 43, 43);
+}
+
+
+.trofeak {
+    width: 400px;
+}
+
+.kep-sor {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: row;
+}
+
+.kep-doboz {
+    width: 30%;
+    border: 3px solid gold;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #14265c;
+}
+
+.kep-doboz img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.kep-doboz p {
+    margin: 0;
+    padding: 12px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
 }
