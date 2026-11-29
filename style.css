@@ -147,3 +147,35 @@ td {
     font-weight: bold;
     text-align: center;
 }
+
+.edzokep {
+    width: 300px;
+    height: auto;
+    border: 2px solid gold;
+    border-radius: 10px;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+hr {
+    clear: both;
+}
+
+ul {
+    font-size: 16pt;
+    margin-top: 0;
+}
+
+.edzoistab {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 750px;
+    margin: 0 auto 30px auto;
+    padding: 20px;
+   
+}
+
