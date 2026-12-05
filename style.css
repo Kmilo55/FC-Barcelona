@@ -1,9 +1,17 @@
 body {
+    color: #ffffff; 
+    background-image: url(Képek/hatter.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-attachment: fixed;
+}
+
+.fo {
     background-color: rgb(3, 7, 60);
-    color: #ffffff;
-    margin: 30px;
-    font-family: Sans-serif;
-    line-height: 1.4;
+    width: 85%;
+    margin: -10px auto;
+    padding: 15px;
+    color: white;
 }
 
 h1 {
