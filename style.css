@@ -151,6 +151,7 @@ td {
     text-align: justify;
     text-indent: 10px;
     color: #f1f5f9;
+    margin-bottom: 28px;
 }
 
 #fooldalszoveg {
@@ -229,9 +230,6 @@ td {
     border-radius: 10px;
 }
 
-img:hover {
-    transform: scale(1.05);
-}
 
 hr {
     clear: both;
@@ -293,4 +291,21 @@ ul {
   padding: 16px;
   font-size: 16px;
   margin-top: 30px;
+}
+
+
+.történelem-jobb {
+    float: right;
+    width: 300px;
+    margin-left: 16px;
+    border-radius: 15px;
+    border: 1px solid #eab308;
+}
+
+.történelem-bal {
+    float: left;
+    width: 300px;
+    margin-right: 16px;
+    border-radius: 15px;
+    border: 1px solid #eab308;
 }
