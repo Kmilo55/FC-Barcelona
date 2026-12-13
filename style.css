@@ -309,3 +309,7 @@ ul {
     border-radius: 15px;
     border: 1px solid #eab308;
 }
+
+img:hover {
+    transform: scale(1.02);
+}
